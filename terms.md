@@ -13,7 +13,7 @@ Reship adds an action to the Shopify order page that creates a new $0 order (ite
 ## 2. Your responsibilities
 
 - You are responsible for checking the new address, items and quantities before creating a reship order.
-- Reship creates a real order. It deducts inventory for the reshipped items and does not restock returned items or change the original order. You handle restocking, refunds, labels and fulfillment.
+- Reship creates a real order that reserves inventory like any order. If you leave the restock option ticked, Reship adds the reshipped quantities back to on-hand stock, and they are deducted again when the reship order is fulfilled. Tick it only when the returned items are actually back in stock. Reship adds tags to the original order and does not otherwise change it. You handle refunds, labels and fulfillment.
 - You are responsible for complying with laws that apply to your store and customers, including privacy law.
 - You must keep your Shopify account secure.
 
