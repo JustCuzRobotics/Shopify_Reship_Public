@@ -57,6 +57,7 @@ Untick the box if the returned items are damaged or not back on the shelf yet. I
 | `read_products` | Read each line item's variant so the reship keeps product links |
 | `read_inventory` | Find which location holds each item (for the stock add-back) |
 | `write_inventory` | Add returned units back to stock (only if the box is ticked) |
+| `read_locations` | Show location names when choosing where stock goes back |
 | `write_draft_orders` | Build the replacement order |
 | `write_orders` | Turn the draft into a real order and tag the original |
 
